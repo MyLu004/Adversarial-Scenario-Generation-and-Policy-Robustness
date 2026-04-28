@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node *)",
+      "Bash(.venv/Scripts/python.exe *)",
+      "mcp__python__run_python_code",
+      "mcp__python__install_package",
+      "Bash(.venv/Scripts/pip.exe install *)",
+      "Bash(grep -v \"^tokenized$\\\\|^latents$\\\\|^stats\\\\|^splits\\\\|^adversarial\\\\|^diffusion\")",
+      "Bash(python -c ' *)",
+      "Bash(python -c \"import torch; ck=torch.load\\('checkpoints/autoencoder_best.pt',map_location='cpu'\\); print\\('best epoch:',ck.get\\('epoch'\\)\\); print\\('best val:',ck.get\\('val_loss'\\)\\); print\\('cfg:',ck.get\\('model_cfg'\\)\\)\")"
+    ]
+  }
+}
